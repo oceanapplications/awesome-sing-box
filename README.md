@@ -63,6 +63,7 @@ Maintained by SagerNet, using the sing-box core directly:
 
 - [sublink-worker](https://github.com/7Sageer/sublink-worker) - Cloudflare Worker that converts subscriptions for multiple clients, including sing-box.
 - [serenity](https://github.com/SagerNet/serenity) - Official sing-box configuration generator server.
+- [clash-singbox-converter](https://github.com/planetlinkinc/clash-singbox-converter) - Zero-dependency offline CLI and ESM library that converts bidirectionally between Clash/Mihomo YAML, sing-box JSON, and proxy URIs (VLESS REALITY, AnyTLS, Hysteria2, Trojan, Shadowsocks, VMess) with secret-redacted validation.
 
 ## Disclosure
 
