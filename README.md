@@ -37,6 +37,7 @@ Maintained by SagerNet, using the sing-box core directly:
 - [ShellCrash](https://github.com/juewuy/ShellCrash) - Run sing-box or mihomo as a client from a shell; popular on routers.
 - [GUI.for.SingBox](https://github.com/GUI-for-Cores/GUI.for.SingBox) - Modern, lightweight desktop GUI built with Wails (Go) and Vue 3.
 - [Throne](https://github.com/throneproj/Throne) - Cross-platform GUI proxy utility powered by sing-box; a maintained successor in the nekoray lineage.
+- [Pax Connect](https://github.com/Moore-developers/pax-connect-app) - Native macOS 26 (Apple Silicon) Pure AppKit GUI built on sing-box with Clash YAML/sing-box JSON import, per-executable TUN routing, fail-closed pinned routes, 2-hop chains, and local AI CLI usage analysis (GPL-3.0).
 
 ## Mobile and Apple-platform clients
 
