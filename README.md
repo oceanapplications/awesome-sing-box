@@ -63,6 +63,7 @@ Maintained by SagerNet, using the sing-box core directly:
 
 - [sublink-worker](https://github.com/7Sageer/sublink-worker) - Cloudflare Worker that converts subscriptions for multiple clients, including sing-box.
 - [serenity](https://github.com/SagerNet/serenity) - Official sing-box configuration generator server.
+- [VPNSmith VLESS + Reality config generator](https://www.vpnsmith.com/en/tools/vless-reality-config-generator) - Free browser-based generator for VLESS + Reality server and client configs (sing-box and Xray-core). Runs client-side, no signup.
 
 ## Disclosure
 
