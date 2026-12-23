@@ -37,12 +37,14 @@ Maintained by SagerNet, using the sing-box core directly:
 - [ShellCrash](https://github.com/juewuy/ShellCrash) - Run sing-box or mihomo as a client from a shell; popular on routers.
 - [GUI.for.SingBox](https://github.com/GUI-for-Cores/GUI.for.SingBox) - Modern, lightweight desktop GUI built with Wails (Go) and Vue 3.
 - [Throne](https://github.com/throneproj/Throne) - Cross-platform GUI proxy utility powered by sing-box; a maintained successor in the nekoray lineage.
+- [Veloce Desktop](https://github.com/frank-vpl/Veloce-Desktop) - Windows/Linux/macOS client (Tauri + Rust) powered by Hiddify Core, with Aether WARP profiles, region routing and TUN/system-proxy modes.
 
 ## Mobile and Apple-platform clients
 
 - [Hiddify](https://github.com/hiddify/hiddify-app) - Multi-platform auto-proxy client supporting sing-box, Xray, TUIC, Hysteria, Reality, Trojan, and more.
 - [NekoBox for Android](https://github.com/MatsuriDayo/NekoBoxForAndroid) - sing-box based universal proxy toolchain for Android.
 - [Karing](https://github.com/KaringX/karing) - Simple and powerful proxy utility with support for Clash and sing-box routing rules; iOS, Android, Windows, macOS.
+- [Veloce](https://github.com/frank-vpl/Veloce) - Android client (Kotlin/Jetpack Compose) powered by Hiddify Core, with Aether WARP profiles, region routing and per-app proxy.
 - [Traveler's VPN](https://travelersvpn.com/) - Commercial, closed-source iOS/iPadOS/macOS client built on the sing-box core; automatic split-tunnel travel routing over user-supplied Outline/Shadowsocks, WireGuard, or Trojan servers, driven by `.srs` rule sets. *(Maintained by this list's author; see disclosure below.)*
 
 ## Server panels and install scripts
