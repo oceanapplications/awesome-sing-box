@@ -37,6 +37,7 @@ Maintained by SagerNet, using the sing-box core directly:
 - [ShellCrash](https://github.com/juewuy/ShellCrash) - Run sing-box or mihomo as a client from a shell; popular on routers.
 - [GUI.for.SingBox](https://github.com/GUI-for-Cores/GUI.for.SingBox) - Modern, lightweight desktop GUI built with Wails (Go) and Vue 3.
 - [Throne](https://github.com/throneproj/Throne) - Cross-platform GUI proxy utility powered by sing-box; a maintained successor in the nekoray lineage.
+- [SVOI](https://github.com/1atex/svoi) - Windows GUI that fetches separate subscription profiles for sing-box, Xray and Mihomo and lets you switch cores.
 
 ## Mobile and Apple-platform clients
 
