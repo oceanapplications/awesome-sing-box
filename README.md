@@ -63,7 +63,7 @@ Maintained by SagerNet, using the sing-box core directly:
 
 - [sublink-worker](https://github.com/7Sageer/sublink-worker) - Cloudflare Worker that converts subscriptions for multiple clients, including sing-box.
 - [serenity](https://github.com/SagerNet/serenity) - Official sing-box configuration generator server.
-
+- [clash-singbox-rules-kit](https://github.com/mingxiaoxin1314-max/clash-singbox-rules-kit) - sing-box 1.10+ configuration template (`rule_set`, `sniff`, and `hijack-dns`) with cross-platform network, Fake-IP, and TLS diagnostic scripts.
 ## Disclosure
 
 This list is maintained by the developer of [Traveler's VPN](https://travelersvpn.com/), one of the entries above. Every other entry is included on merit and ordered by adoption; corrections and additions are welcome and are held to the same standard regardless of origin.
