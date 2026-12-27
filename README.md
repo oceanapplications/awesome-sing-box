@@ -63,6 +63,7 @@ Maintained by SagerNet, using the sing-box core directly:
 
 - [sublink-worker](https://github.com/7Sageer/sublink-worker) - Cloudflare Worker that converts subscriptions for multiple clients, including sing-box.
 - [serenity](https://github.com/SagerNet/serenity) - Official sing-box configuration generator server.
+- [free-landing-ip](https://github.com/yaping-pro/free-landing-ip) - Open-source (MIT) bilingual routing playbook, fail-closed template assertions, and read-only diagnostics for attaching free residential exits to an existing VPS running sing-box or Mihomo.
 
 ## Disclosure
 
